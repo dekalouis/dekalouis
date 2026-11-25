@@ -3,11 +3,8 @@
 
 # About:
 - I’m currently working with [Sokratech](https://sokratech.io)</br>
-- I’m currently learning more about **system design, Rust, and a few others.**</br>
-- I can help you with **your fullstack needs**</br>
-- I’m currently working on **a few projects**</br>
-- All of my projects are available at [dekalouis.com](https://dekalouis.com)</br>
-- Know about my experiences [here](https://drive.google.com/file/d/1FO-DriP8GrmLyh8ye55cifOeMvMMWuxh/view?usp=sharing)</br>
+- Past projects are available at [dekalouis.com](https://dekalouis.com)</br>
+- Know about my experiences [here](https://www.linkedin.com/in/dekalouis/)</br>
 - **I have 11 cats even though I'm allergic to them.**</br>
 
 
