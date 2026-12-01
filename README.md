@@ -2,7 +2,7 @@
 <h3>An ex-BD turned AI Fullstack Dev / SWE (Sometimes FDE... I wear many hats.)</h3>
 
 # About:
-- I’m currently working with [Sokratech](https://sokratech.io)</br>
+- I’m currently working with [AutomationBoutique](https://www.automationboutique.com/)</br>
 - Past projects are available at [dekalouis.com](https://dekalouis.com)</br>
 - Know about my experiences [here](https://www.linkedin.com/in/dekalouis/)</br>
 - **I have 11 cats even though I'm allergic to them.**</br>
