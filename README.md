@@ -7,15 +7,13 @@ Ex-BD turned AI fullstack dev / SWE (sometimes FDE - I wear many hats).
 - Experience: [LinkedIn](https://www.linkedin.com/in/dekalouis/)
 - I have 11 cats even though I'm allergic to them.
 
-**Languages**
-
+**Languages**<br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?logo=rust&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 
-**Stack**
-
+**Stack**<br>
 ![React](https://img.shields.io/badge/React-1F2328?logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-1F2328?logo=nextdotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-1F2328?logo=nestjs&logoColor=E0234E)
@@ -26,4 +24,4 @@ Ex-BD turned AI fullstack dev / SWE (sometimes FDE - I wear many hats).
 ![Redis](https://img.shields.io/badge/Redis-1F2328?logo=redis&logoColor=FF4438)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-1F2328?logo=kubernetes&logoColor=326CE5)
 
-![](https://streak-stats.demolab.com/?user=dekalouis&theme=dark&hide_border=true)<br/>
+![](https://streak-stats.demolab.com/?user=dekalouis&theme=dark&hide_border=true&background=0D1117)
