@@ -1,6 +1,6 @@
 ## Hi, I'm Deka
 
-Ex-BD turned fullstack dev / SWE (sometimes FDE - I wear many hats, more so now with AI).
+Ex-BD turned fullstack dev / SWE (sometimes FDE. I wear many hats, more so now with AI...)
 
 - Currently building at [AutomationBoutique](https://www.automationboutique.com/)
 - Web: [dekalouis.com](https://dekalouis.com)
