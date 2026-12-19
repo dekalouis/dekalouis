@@ -11,7 +11,6 @@ Ex-BD turned fullstack dev / SWE (sometimes FDE. I wear many hats, more so now w
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?logo=rust&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 
 **Stack**<br>
 ![React](https://img.shields.io/badge/React-1F2328?logo=react&logoColor=61DAFB)
